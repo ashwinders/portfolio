@@ -147,10 +147,6 @@ button:focus-visible {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cloud {
-    animation: none;
-  }
-
   *,
   *::before,
   *::after {

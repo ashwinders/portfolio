@@ -174,7 +174,7 @@
     </script>
     <link
       rel="stylesheet"
-      href="src/css/style.css?v=1793733569"
+      href="src/css/style.css?v=1795634862"
     />
   </head>
   <body>
@@ -391,234 +391,20 @@
         class="hero min-vh-100"
         id="hero"
       >
+        <div class="scene">
+          <canvas
+            id="sky"
+            aria-hidden="true"
+          ></canvas>
+        </div>
         <div class="container">
           <div class="row">
             <div class="col">
-              <div class="scene">
-                <div class="sun"></div>
-                <div class="moon">
-                  <svg
-                    aria-hidden="true"
-                    width="272"
-                    height="272"
-                    viewBox="0 0 272 272"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <mask
-                      id="mask0"
-                      mask-type="alpha"
-                      maskUnits="userSpaceOnUse"
-                      x="0"
-                      y="0"
-                      width="272"
-                      height="272"
-                    >
-                      <rect
-                        width="272"
-                        height="272"
-                        rx="136"
-                        fill="#F2F2F2"
-                      />
-                    </mask>
-                    <g mask="url(#mask0)">
-                      <g filter="url(#filter0_d)">
-                        <rect
-                          width="272"
-                          height="272"
-                          rx="136"
-                          fill="white"
-                        />
-                      </g>
-                      <ellipse
-                        cx="175"
-                        cy="159"
-                        rx="35"
-                        ry="33"
-                        fill="#F2F2F2"
-                      />
-                      <ellipse
-                        cx="26.2622"
-                        cy="198.886"
-                        rx="45.5"
-                        ry="39"
-                        transform="rotate(-23.4505 26.2622 198.886)"
-                        fill="#F2F2F2"
-                      />
-                      <ellipse
-                        cx="97.5"
-                        cy="54"
-                        rx="26.5"
-                        ry="21"
-                        fill="#F2F2F2"
-                      />
-                      <ellipse
-                        cx="208.96"
-                        cy="20.8669"
-                        rx="28.5"
-                        ry="23"
-                        transform="rotate(21.5699 208.96 20.8669)"
-                        fill="#F2F2F2"
-                      />
-                    </g>
-                    <defs>
-                      <filter
-                        id="filter0_d"
-                        x="-30"
-                        y="-30"
-                        width="332"
-                        height="332"
-                        filterUnits="userSpaceOnUse"
-                        color-interpolation-filters="sRGB"
-                      >
-                        <feFlood
-                          flood-opacity="0"
-                          result="BackgroundImageFix"
-                        />
-                        <feColorMatrix
-                          in="SourceAlpha"
-                          type="matrix"
-                          values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"
-                        />
-                        <feOffset />
-                        <feGaussianBlur stdDeviation="15" />
-                        <feColorMatrix
-                          type="matrix"
-                          values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.4 0"
-                        />
-                        <feBlend
-                          mode="normal"
-                          in2="BackgroundImageFix"
-                          result="effect1_dropShadow"
-                        />
-                        <feBlend
-                          mode="normal"
-                          in="SourceGraphic"
-                          in2="effect1_dropShadow"
-                          result="shape"
-                        />
-                      </filter>
-                    </defs>
-                  </svg>
-                </div>
-                <div class="cloud cloud-1">
-                  <svg
-                    aria-hidden="true"
-                    width="182"
-                    height="117"
-                    viewBox="0 0 182 117"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <rect
-                      y="74.5089"
-                      width="181.94"
-                      height="41.5864"
-                      rx="20.7932"
-                      fill="white"
-                    />
-                    <circle
-                      cx="85.7718"
-                      cy="43.3191"
-                      r="43.3191"
-                      fill="white"
-                    />
-                    <circle
-                      cx="42.0195"
-                      cy="74.9421"
-                      r="28.1574"
-                      fill="white"
-                    />
-                    <circle
-                      cx="136.455"
-                      cy="59.3472"
-                      r="35.9549"
-                      fill="white"
-                    />
-                  </svg>
-                </div>
-                <div class="cloud cloud-2">
-                  <svg
-                    aria-hidden="true"
-                    width="208"
-                    height="133"
-                    viewBox="0 0 208 133"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <rect
-                      y="85.1809"
-                      width="208"
-                      height="47.5429"
-                      rx="23.7714"
-                      fill="#F9F9F9"
-                    />
-                    <circle
-                      cx="98.057"
-                      cy="49.5238"
-                      r="49.5238"
-                      fill="#F9F9F9"
-                    />
-                    <ellipse
-                      cx="149.19"
-                      cy="78.9905"
-                      rx="32.1905"
-                      ry="32.1905"
-                      fill="#F9F9F9"
-                    />
-                    <circle
-                      cx="47.6048"
-                      cy="58.0048"
-                      r="41.1048"
-                      fill="#F9F9F9"
-                    />
-                  </svg>
-                </div>
-                <div class="cloud cloud-3">
-                  <svg
-                    aria-hidden="true"
-                    width="244"
-                    height="124"
-                    viewBox="0 0 244 124"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                  >
-                    <rect
-                      y="88.4928"
-                      width="244"
-                      height="35.2253"
-                      rx="17.6127"
-                      fill="white"
-                    />
-                    <circle
-                      cx="145.627"
-                      cy="51.9788"
-                      r="51.9788"
-                      fill="white"
-                    />
-                    <circle
-                      cx="82.9084"
-                      cy="68.3028"
-                      r="37.3732"
-                      fill="white"
-                    />
-                    <circle
-                      cx="42.2338"
-                      cy="88.6282"
-                      r="24.1916"
-                      fill="white"
-                    />
-                    <circle
-                      cx="202.722"
-                      cy="81.5808"
-                      r="30.8908"
-                      fill="white"
-                    />
-                  </svg>
-                </div>
-              </div>
               <h1 class="hero__title mb-4">
-                <span class="proficient">Seasoned Full-Stack</span>
+                <span class="proficient reset">
+                  <span class="proficient">Seasoned</span>
+                  <span class="proficient">Full-Stack</span>
+                </span>
                 <br />
                 Web Developer
               </h1>
@@ -977,6 +763,746 @@
         </svg>
       </button>
     </footer>
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+        }
+      }
+    </script>
+    <script type="module">
+      import * as THREE from "three";
+      import { MarchingCubes } from "three/addons/objects/MarchingCubes.js";
+
+      const canvas = document.getElementById("sky");
+      const wrap = canvas.parentElement;
+      const heroEl = document.getElementById("hero");
+      const reduceMotion = matchMedia(
+        "(prefers-reduced-motion: reduce)",
+      ).matches;
+
+      let renderer;
+      try {
+        renderer = new THREE.WebGLRenderer({
+          canvas,
+          alpha: true,
+          antialias: true,
+          powerPreference: "high-performance",
+        });
+      } catch (err) {
+        canvas.remove();
+        throw err;
+      }
+      renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+      renderer.outputColorSpace = THREE.SRGBColorSpace;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.12;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 100);
+      const SUN_Z = -6;
+      const LOOK_Y = -0.55;
+      const CAMERA_Y = 0.4;
+      const PARALLAX_X = 0.65;
+      const PARALLAX_Y = 0.3;
+      camera.position.set(0, CAMERA_Y, 14);
+
+      const hemi = new THREE.HemisphereLight(0xffffff, 0x787084, 2);
+      const key = new THREE.DirectionalLight(0xffe4bd, 3.2);
+      key.position.set(-4, 7, 6);
+      const rim = new THREE.DirectionalLight(0x9bb8ff, 1);
+      rim.position.set(5, 2, -4);
+      scene.add(hemi, key, rim);
+
+      function seededRandom(seed) {
+        return () => {
+          seed = (seed * 1664525 + 1013904223) >>> 0;
+          return seed / 4294967296;
+        };
+      }
+
+      function makeCanvasTexture(width, height, draw) {
+        const el = document.createElement("canvas");
+        el.width = width;
+        el.height = height;
+        draw(el.getContext("2d"), width, height);
+        const texture = new THREE.CanvasTexture(el);
+        texture.colorSpace = THREE.SRGBColorSpace;
+        return texture;
+      }
+
+      function makeGlowTexture(inner, middle, outer) {
+        return makeCanvasTexture(256, 256, (ctx) => {
+          const gradient = ctx.createRadialGradient(128, 128, 0, 128, 128, 128);
+          gradient.addColorStop(0, inner);
+          gradient.addColorStop(0.28, middle);
+          gradient.addColorStop(0.62, outer);
+          gradient.addColorStop(1, "rgba(255, 255, 255, 0)");
+          ctx.fillStyle = gradient;
+          ctx.fillRect(0, 0, 256, 256);
+        });
+      }
+
+      function makeMoonTexture() {
+        const random = seededRandom(41);
+        const texture = makeCanvasTexture(1024, 512, (ctx, w, h) => {
+          ctx.fillStyle = "#e9e8ef";
+          ctx.fillRect(0, 0, w, h);
+
+          for (let i = 0; i < 24; i++) {
+            const x = random() * w;
+            const y = random() * h;
+            const r = 24 + random() * 85;
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.scale(1.4, 0.8);
+            const maria = ctx.createRadialGradient(0, 0, 0, 0, 0, r);
+            maria.addColorStop(0, "rgba(105, 108, 132, 0.28)");
+            maria.addColorStop(0.7, "rgba(130, 132, 153, 0.14)");
+            maria.addColorStop(1, "rgba(150, 150, 170, 0)");
+            ctx.fillStyle = maria;
+            ctx.beginPath();
+            ctx.arc(0, 0, r, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+
+          for (let i = 0; i < 160; i++) {
+            const x = random() * w;
+            const y = random() * h;
+            const r = 1.5 + Math.pow(random(), 2) * 17;
+            const crater = ctx.createRadialGradient(
+              x - r * 0.25,
+              y - r * 0.25,
+              r * 0.1,
+              x,
+              y,
+              r,
+            );
+            crater.addColorStop(0, "rgba(92, 95, 120, 0.42)");
+            crater.addColorStop(0.68, "rgba(120, 122, 145, 0.26)");
+            crater.addColorStop(0.82, "rgba(255, 255, 255, 0.46)");
+            crater.addColorStop(1, "rgba(255, 255, 255, 0)");
+            ctx.fillStyle = crater;
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          for (let i = 0; i < 2000; i++) {
+            const x = random() * w;
+            const y = random() * h;
+            const r = 0.5 + random() * 1.4;
+            ctx.fillStyle =
+              random() > 0.5
+                ? "rgba(255, 255, 255, 0.05)"
+                : "rgba(90, 92, 115, 0.05)";
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        });
+
+        texture.wrapS = THREE.RepeatWrapping;
+        texture.anisotropy = Math.min(
+          renderer.capabilities.getMaxAnisotropy(),
+          8,
+        );
+        return texture;
+      }
+
+      function makeSunTexture() {
+        const random = seededRandom(7);
+        const texture = makeCanvasTexture(1024, 512, (ctx, w, h) => {
+          ctx.fillStyle = "#ffc062";
+          ctx.fillRect(0, 0, w, h);
+
+          for (let i = 0; i < 10; i++) {
+            const x = random() * w;
+            const y = random() * h;
+            const r = 60 + random() * 140;
+            const plume = ctx.createRadialGradient(x, y, 0, x, y, r);
+            plume.addColorStop(0, "rgba(255, 236, 180, 0.35)");
+            plume.addColorStop(1, "rgba(255, 236, 180, 0)");
+            ctx.fillStyle = plume;
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          for (let i = 0; i < 8; i++) {
+            const x = random() * w;
+            const y = random() * h;
+            const r = 18 + random() * 42;
+            const patch = ctx.createRadialGradient(x, y, 0, x, y, r);
+            patch.addColorStop(0, "rgba(230, 120, 20, 0.28)");
+            patch.addColorStop(1, "rgba(230, 120, 20, 0)");
+            ctx.fillStyle = patch;
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          for (let i = 0; i < 1000; i++) {
+            const x = random() * w;
+            const y = random() * h;
+            const r = 0.6 + random() * 2.4;
+            ctx.fillStyle =
+              random() > 0.5
+                ? "rgba(255, 240, 200, 0.1)"
+                : "rgba(200, 90, 10, 0.08)";
+            ctx.beginPath();
+            ctx.arc(x, y, r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+        });
+
+        texture.wrapS = THREE.RepeatWrapping;
+        texture.anisotropy = Math.min(
+          renderer.capabilities.getMaxAnisotropy(),
+          8,
+        );
+        return texture;
+      }
+
+      function glowSprite(texture, size, opacity) {
+        const sprite = new THREE.Sprite(
+          new THREE.SpriteMaterial({
+            map: texture,
+            transparent: true,
+            opacity,
+            blending: THREE.AdditiveBlending,
+            depthWrite: false,
+          }),
+        );
+        sprite.scale.set(size, size, 1);
+        return sprite;
+      }
+
+      const sunGroup = new THREE.Group();
+      const sunTexture = makeSunTexture();
+      const sunMesh = new THREE.Mesh(
+        new THREE.SphereGeometry(2.36, 64, 64),
+        new THREE.MeshStandardMaterial({
+          map: sunTexture,
+          emissiveMap: sunTexture,
+          bumpMap: sunTexture,
+          bumpScale: 0.03,
+          color: 0xffc062,
+          emissive: 0xff8f24,
+          emissiveIntensity: 0.48,
+          roughness: 0.92,
+        }),
+      );
+      sunGroup.add(
+        glowSprite(
+          makeGlowTexture(
+            "rgba(255, 202, 112, 0.72)",
+            "rgba(255, 174, 70, 0.3)",
+            "rgba(255, 174, 70, 0.07)",
+          ),
+          10.81,
+          0.9,
+        ),
+        sunMesh,
+      );
+      sunGroup.position.set(0, 1.7, SUN_Z);
+      scene.add(sunGroup);
+
+      const moonTexture = makeMoonTexture();
+      const moonGroup = new THREE.Group();
+      const moonMesh = new THREE.Mesh(
+        new THREE.SphereGeometry(2.05, 64, 64),
+        new THREE.MeshStandardMaterial({
+          map: moonTexture,
+          bumpMap: moonTexture,
+          bumpScale: 0.12,
+          roughness: 1,
+        }),
+      );
+      moonGroup.add(
+        glowSprite(
+          makeGlowTexture(
+            "rgba(235, 240, 255, 0.42)",
+            "rgba(180, 197, 255, 0.14)",
+            "rgba(180, 197, 255, 0.05)",
+          ),
+          8.2,
+          0.72,
+        ),
+        moonMesh,
+      );
+      moonGroup.position.copy(sunGroup.position);
+      scene.add(moonGroup);
+
+      function makeCloudGeometry(seed, preset = "cumulus") {
+        const random = seededRandom(seed);
+        const material = new THREE.MeshBasicMaterial();
+        const field = new MarchingCubes(48, material, false, false, 20000);
+        field.isolation = 80;
+        // balls: [x, y, z, strength] in field space
+        const presets = {
+          dome: [
+            [0.5, 0.52, 0.5, 1.3],
+            [0.32, 0.48, 0.5, 0.6],
+            [0.68, 0.48, 0.5, 0.6],
+            [0.42, 0.63, 0.5, 0.7],
+            [0.58, 0.63, 0.5, 0.7],
+            [0.5, 0.71, 0.5, 0.55],
+          ],
+          cumulus: [
+            [0.5, 0.5, 0.5, 1.1],
+            [0.2, 0.46, 0.5, 0.42],
+            [0.33, 0.45, 0.5, 0.72],
+            [0.67, 0.45, 0.5, 0.75],
+            [0.8, 0.47, 0.5, 0.44],
+            [0.35, 0.61, 0.5, 0.6],
+            [0.5, 0.66, 0.5, 0.66],
+            [0.65, 0.61, 0.5, 0.62],
+            [0.44, 0.45, 0.52, 0.55],
+            [0.56, 0.45, 0.48, 0.55],
+          ],
+        };
+        const balls = presets[preset] || presets.cumulus;
+        balls.forEach(([x, y, z, strength]) => {
+          field.addBall(
+            x + (random() - 0.5) * 0.02,
+            y + (random() - 0.5) * 0.02,
+            z + (random() - 0.5) * 0.02,
+            strength + (random() - 0.5) * 0.08,
+            12,
+          );
+        });
+        field.update();
+        const geometry = field.geometry;
+        geometry.computeBoundingBox();
+        geometry.computeBoundingSphere();
+        material.dispose();
+        return geometry;
+      }
+
+      function makeCloud(geometry, rotation, seed) {
+        const random = seededRandom(seed + 99);
+        const material = new THREE.MeshPhysicalMaterial({
+          color: 0xffffff,
+          roughness: 0.28 + random() * 0.08,
+          metalness: 0,
+          clearcoat: 0.8,
+          clearcoatRoughness: 0.25,
+        });
+        const mesh = new THREE.Mesh(geometry, material);
+        mesh.rotation.y = rotation;
+        const group = new THREE.Group();
+        group.add(mesh);
+        group.userData = {
+          mesh,
+          material,
+          base: new THREE.Vector3(),
+          amp: 0,
+          speed: 0,
+          parallax: 0,
+          phase: rotation * 3,
+          rotation,
+          tint: 0.94 + random() * 0.06,
+        };
+        scene.add(group);
+        return group;
+      }
+
+      const domeGeometry = makeCloudGeometry(7, "dome");
+      const cumulusGeometry = makeCloudGeometry(19, "cumulus");
+
+      const clouds = [
+        makeCloud(cumulusGeometry, -0.35, 7),
+        makeCloud(domeGeometry, 0.45, 19),
+        makeCloud(cumulusGeometry, -0.15, 31),
+      ];
+      const cloudTintDark = new THREE.Color(0xc8c9db);
+      const cloudTintLight = new THREE.Color(0xffffff);
+
+      const nightGroup = new THREE.Group();
+      scene.add(nightGroup);
+
+      const starTexture = makeGlowTexture(
+        "rgba(255, 255, 255, 1)",
+        "rgba(200, 215, 255, 0.45)",
+        "rgba(200, 215, 255, 0.08)",
+      );
+
+      function makeStreakTexture() {
+        return makeCanvasTexture(256, 32, (ctx) => {
+          const gradient = ctx.createLinearGradient(0, 16, 256, 16);
+          gradient.addColorStop(0, "rgba(255, 255, 255, 0)");
+          gradient.addColorStop(0.7, "rgba(200, 220, 255, 0.55)");
+          gradient.addColorStop(1, "rgba(255, 255, 255, 1)");
+          ctx.fillStyle = gradient;
+          ctx.fillRect(0, 0, 256, 32);
+        });
+      }
+
+      const starRandom = seededRandom(1234);
+      const starLayers = [];
+      [
+        [180, 0.22, 0.5, 0.7],
+        [120, 0.32, 0.7, 1.1],
+        [60, 0.45, 0.9, 1.6],
+      ].forEach(([count, size, opacity, speed], layer) => {
+        const positions = new Float32Array(count * 3);
+        for (let i = 0; i < count; i++) {
+          positions[i * 3] = (starRandom() - 0.5) * 56;
+          positions[i * 3 + 1] = -4 + starRandom() * 20;
+          positions[i * 3 + 2] = -28 + starRandom() * 16;
+        }
+        const geometry = new THREE.BufferGeometry();
+        geometry.setAttribute(
+          "position",
+          new THREE.BufferAttribute(positions, 3),
+        );
+        const material = new THREE.PointsMaterial({
+          map: starTexture,
+          size,
+          transparent: true,
+          opacity,
+          depthWrite: false,
+          blending: THREE.AdditiveBlending,
+          color: layer === 2 ? 0xffffff : 0xdfe8ff,
+        });
+        const points = new THREE.Points(geometry, material);
+        points.frustumCulled = false;
+        nightGroup.add(points);
+        starLayers.push({ material, base: opacity, speed, phase: layer * 2.1 });
+      });
+
+      const glowStars = [];
+      for (let i = 0; i < 10; i++) {
+        const sprite = glowSprite(starTexture, 0.7 + starRandom() * 0.7, 0.5);
+        sprite.position.set(
+          (starRandom() - 0.5) * 44,
+          -2 + starRandom() * 15,
+          -24 + starRandom() * 10,
+        );
+        nightGroup.add(sprite);
+        glowStars.push({
+          sprite,
+          base: 0.3 + starRandom() * 0.3,
+          speed: 1 + starRandom() * 2,
+          phase: starRandom() * Math.PI * 2,
+        });
+      }
+
+      const streakTexture = makeStreakTexture();
+      const meteors = [];
+      for (let i = 0; i < 2; i++) {
+        const material = new THREE.SpriteMaterial({
+          map: streakTexture,
+          transparent: true,
+          opacity: 0,
+          depthWrite: false,
+          blending: THREE.AdditiveBlending,
+        });
+        const sprite = new THREE.Sprite(material);
+        sprite.scale.set(4.5, 0.35, 1);
+        nightGroup.add(sprite);
+        meteors.push({
+          sprite,
+          active: false,
+          t: 0,
+          dur: 1,
+          from: new THREE.Vector3(),
+          to: new THREE.Vector3(),
+        });
+      }
+
+      let meteorTimer = 3;
+
+      function spawnMeteor(m) {
+        m.from.set(
+          -10 + Math.random() * 24,
+          4 + Math.random() * 6,
+          -18 + Math.random() * 6,
+        );
+        m.to
+          .copy(m.from)
+          .add(
+            new THREE.Vector3(
+              -8 - Math.random() * 4,
+              -4 - Math.random() * 2,
+              0,
+            ),
+          );
+        m.dur = 0.9 + Math.random() * 0.4;
+        m.t = 0;
+        m.active = true;
+        m.sprite.position.copy(m.from);
+        m.sprite.material.rotation = Math.atan2(
+          m.to.y - m.from.y,
+          m.to.x - m.from.x,
+        );
+      }
+
+      function updateMeteors(delta) {
+        meteorTimer -= delta;
+        if (meteorTimer <= 0) {
+          const next = meteors.find((m) => !m.active);
+          if (next) spawnMeteor(next);
+          meteorTimer = 4 + Math.random() * 6;
+        }
+        meteors.forEach((m) => {
+          if (!m.active) return;
+          m.t += delta / m.dur;
+          if (m.t >= 1) {
+            m.active = false;
+            m.sprite.material.opacity = 0;
+            return;
+          }
+          m.sprite.position.lerpVectors(m.from, m.to, m.t);
+          m.sprite.material.opacity = Math.sin(Math.PI * m.t) * 0.9;
+        });
+      }
+
+      function syncTheme() {
+        const dark = document.documentElement.classList.contains("theme--dark");
+        nightGroup.visible = dark;
+        sunGroup.visible = !dark;
+        moonGroup.visible = dark;
+        hemi.intensity = dark ? 1.1 : 2;
+        key.intensity = dark ? 1.4 : 3.2;
+        rim.intensity = dark ? 2.2 : 1;
+        renderer.toneMappingExposure = dark ? 1 : 1.12;
+        const base = dark ? cloudTintDark : cloudTintLight;
+        clouds.forEach((cloud) => {
+          cloud.userData.material.color
+            .copy(base)
+            .multiplyScalar(cloud.userData.tint ?? 1);
+        });
+      }
+
+      new MutationObserver(syncTheme).observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["class"],
+      });
+      syncTheme();
+
+      const fitBoxes = [];
+      const corner = new THREE.Vector3();
+
+      function collectFitBoxes() {
+        fitBoxes.length = 0;
+        [sunGroup, moonGroup, ...clouds].forEach((object) => {
+          const box = new THREE.Box3().setFromObject(object);
+          if (clouds.includes(object)) {
+            const data = object.userData;
+            box.expandByVector(
+              new THREE.Vector3(
+                data.amp + data.parallax + 0.12,
+                data.amp * 0.35 + data.parallax * 0.35 + 0.12,
+                0.12,
+              ),
+            );
+          } else {
+            box.expandByScalar(0.12);
+          }
+          fitBoxes.push(box);
+        });
+      }
+
+      function fitsCamera(z) {
+        const pointers = [
+          [-1, -1],
+          [-1, 1],
+          [1, -1],
+          [1, 1],
+        ];
+        for (const [px, py] of pointers) {
+          camera.position.set(px * PARALLAX_X, CAMERA_Y - py * PARALLAX_Y, z);
+          camera.lookAt(0, LOOK_Y, SUN_Z);
+          camera.updateMatrixWorld();
+          for (const box of fitBoxes) {
+            for (let i = 0; i < 8; i++) {
+              corner.set(
+                i & 1 ? box.max.x : box.min.x,
+                i & 2 ? box.max.y : box.min.y,
+                i & 4 ? box.max.z : box.min.z,
+              );
+              corner.project(camera);
+              if (Math.abs(corner.x) > 0.92 || Math.abs(corner.y) > 0.92) {
+                return false;
+              }
+            }
+          }
+        }
+        return true;
+      }
+
+      function fitCamera() {
+        collectFitBoxes();
+        let low = 8;
+        let high = 50;
+        while (!fitsCamera(high) && high < 90) high += 10;
+        for (let i = 0; i < 22; i++) {
+          const mid = (low + high) / 2;
+          if (fitsCamera(mid)) high = mid;
+          else low = mid;
+        }
+        camera.position.z = high;
+      }
+
+      function layoutScene() {
+        const compact = camera.aspect < 0.85;
+        sunGroup.position.y = compact ? 2.15 : 1.7;
+        moonGroup.position.y = sunGroup.position.y;
+
+        // layouts: [x, y, z, scale, driftAmp, driftSpeed, parallax]
+        const layouts = compact
+          ? [
+              [-2.05, -0.15, -2.5, 1.65, 0.25, 0.11, 0.18],
+              [1.15, -1.25, 0.8, 1.98, 0.35, 0.16, 0.38],
+              [1.95, 0.7, 4, 1.87, 0.45, 0.22, 0.65],
+            ]
+          : [
+              [-4.55, -0.1, -2.5, 2.04, 0.45, 0.11, 0.18],
+              [0.95, -1.25, 0.8, 2.42, 0.6, 0.16, 0.38],
+              [4.35, 0.7, 4, 2.59, 0.8, 0.22, 0.65],
+            ];
+
+        clouds.forEach((cloud, index) => {
+          const [x, y, z, scale, amp, speed, parallax] = layouts[index];
+          const data = cloud.userData;
+          cloud.position.set(x, y, z);
+          cloud.scale.set(scale, scale * 0.66, scale);
+          data.base.copy(cloud.position);
+          data.amp = amp;
+          data.speed = speed;
+          data.parallax = parallax;
+        });
+
+        fitCamera();
+      }
+
+      function size() {
+        const width = wrap.clientWidth || 1;
+        const height = wrap.clientHeight || 1;
+        renderer.setSize(width, height, false);
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+        layoutScene();
+        if (reduceMotion) render(0, 0);
+      }
+
+      const pointer = { x: 0, y: 0 };
+      const smooth = { x: 0, y: 0 };
+
+      new ResizeObserver(size).observe(heroEl);
+      size();
+
+      if (!reduceMotion) {
+        heroEl.addEventListener("pointermove", (event) => {
+          if (event.pointerType === "touch") return;
+          const rect = heroEl.getBoundingClientRect();
+          pointer.x = THREE.MathUtils.clamp(
+            ((event.clientX - rect.left) / rect.width - 0.5) * 2,
+            -1,
+            1,
+          );
+          pointer.y = THREE.MathUtils.clamp(
+            ((event.clientY - rect.top) / rect.height - 0.5) * 2,
+            -1,
+            1,
+          );
+        });
+
+        heroEl.addEventListener("pointerleave", () => {
+          pointer.x = 0;
+          pointer.y = 0;
+        });
+      }
+
+      let elapsed = 0;
+
+      function render(delta, time) {
+        const blend = reduceMotion ? 1 : 1 - Math.exp(-delta * 5);
+        smooth.x += (pointer.x - smooth.x) * blend;
+        smooth.y += (pointer.y - smooth.y) * blend;
+
+        camera.lookAt(0, LOOK_Y, SUN_Z);
+
+        sunMesh.rotation.y = time * 0.012;
+        moonMesh.rotation.y = time * 0.018;
+
+        clouds.forEach((cloud) => {
+          const data = cloud.userData;
+          cloud.position.x =
+            data.base.x +
+            Math.sin(time * data.speed + data.phase) * data.amp +
+            smooth.x * data.parallax;
+          cloud.position.y =
+            data.base.y +
+            Math.cos(time * data.speed * 0.8 + data.phase) * data.amp * 0.35 -
+            smooth.y * data.parallax * 0.35;
+          data.mesh.rotation.y =
+            data.rotation +
+            Math.sin(time * data.speed * 0.6 + data.phase) * 0.04;
+        });
+
+        if (nightGroup.visible) {
+          starLayers.forEach((s) => {
+            s.material.opacity =
+              s.base * (0.6 + 0.4 * Math.sin(time * s.speed + s.phase));
+          });
+          glowStars.forEach((g) => {
+            g.sprite.material.opacity =
+              g.base * (0.55 + 0.45 * Math.sin(time * g.speed + g.phase));
+          });
+          if (!reduceMotion) updateMeteors(delta);
+        }
+
+        renderer.render(scene, camera);
+      }
+
+      if (reduceMotion) {
+        render(0, 0);
+      } else {
+        let running = false;
+        let frame = 0;
+        let last = performance.now();
+
+        function tick(now) {
+          if (!running) return;
+          const delta = Math.min((now - last) / 1000, 0.05);
+          last = now;
+          elapsed += delta;
+          render(delta, elapsed);
+          frame = requestAnimationFrame(tick);
+        }
+
+        function start() {
+          if (running) return;
+          running = true;
+          last = performance.now();
+          frame = requestAnimationFrame(tick);
+        }
+
+        function stop() {
+          running = false;
+          cancelAnimationFrame(frame);
+        }
+
+        let inView = true;
+        new IntersectionObserver(([entry]) => {
+          inView = entry.isIntersecting;
+          if (inView) start();
+          else stop();
+        }).observe(heroEl);
+
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) stop();
+          else if (inView) start();
+        });
+
+        start();
+      }
+    </script>
     <script
       src="https://web3forms.com/client/script.js"
       defer

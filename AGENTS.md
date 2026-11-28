@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Static portfolio site for `ashwinder.me`. No framework, no bundler, no tests. Prettier + ESLint + Stylelint configs present; only Prettier is wired to npm scripts.
+Static portfolio site for `ashwinder.me`. No framework, no bundler, no tests. No lint setup; Prettier is the only formatter.
 
 ## Entrypoints
 - `index.html` — markup, inline SVG icon sprite, inline head theme boot script, inline tail JS (navbar dialog, scroll state, theme toggle, contact form)
@@ -44,8 +44,7 @@ Static portfolio site for `ashwinder.me`. No framework, no bundler, no tests. Pr
 ## Gotchas
 - `node_modules/` ignored. DevDeps: `bootstrap@^5.3.8`, `sass@^1.107.1`, `prettier@^3.9.10`.
 - `README.md` exists. No `opencode.json`.
-- Lint configs exist (`.eslintrc.js`, `.stylelintrc.json` + ignore files) but ESLint/Stylelint are not installed and no npm scripts call them.
-- JS lives inline in `index.html`, no separate JS files.
+- JS lives inline in `index.html` (Three.js hero scene module + tail UI script), no separate JS files.
 - External resources: Google Fonts (Bricolage Grotesque, Google Sans Code), Web3Forms client script. Icons are an inline SVG sprite; no FontAwesome CDN.
 - Root static assets versioned: `favicon*`, `*.png`, `site.webmanifest`, plus SEO files `robots.txt` and `sitemap.xml`.
 - CSS cache-bust: set `?v=` on the `src/css/style.css` link in `index.html` to a fresh unix epoch (`date +%s`) whenever recompiling CSS.
