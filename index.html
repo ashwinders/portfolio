@@ -153,6 +153,11 @@
       crossorigin
     />
     <link
+      rel="preconnect"
+      href="https://cdn.jsdelivr.net"
+      crossorigin
+    />
+    <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Google+Sans+Code:wght@300..800&display=swap"
       rel="stylesheet"
     />
@@ -1039,7 +1044,7 @@
       function makeCloudGeometry(seed, preset = "cumulus") {
         const random = seededRandom(seed);
         const material = new THREE.MeshBasicMaterial();
-        const field = new MarchingCubes(48, material, false, false, 20000);
+        const field = new MarchingCubes(40, material, false, false, 20000);
         field.isolation = 80;
         // balls: [x, y, z, strength] in field space
         const presets = {
@@ -1503,10 +1508,6 @@
         start();
       }
     </script>
-    <script
-      src="https://web3forms.com/client/script.js"
-      defer
-    ></script>
     <script>
       document.querySelector(".scroll-to-top").addEventListener("click", () => {
         window.scrollTo({
@@ -1626,6 +1627,32 @@
 
       const contactForm = document.getElementById("contact-form");
       const contactStatus = document.getElementById("contact-form-status");
+
+      function loadWeb3Forms() {
+        if (window.hcaptcha || document.querySelector("script[data-web3forms]"))
+          return;
+        const script = document.createElement("script");
+        script.src = "https://web3forms.com/client/script.js";
+        script.defer = true;
+        script.dataset.web3forms = "true";
+        document.head.appendChild(script);
+      }
+
+      const contactSection = document.getElementById("contact");
+      if (contactSection) {
+        new IntersectionObserver(
+          (entries, observer) => {
+            if (entries.some((entry) => entry.isIntersecting)) {
+              loadWeb3Forms();
+              observer.disconnect();
+            }
+          },
+          { rootMargin: "400px" },
+        ).observe(contactSection);
+        contactSection.addEventListener("focusin", loadWeb3Forms, {
+          once: true,
+        });
+      }
 
       const statusColors = [
         "text-bg-success",
